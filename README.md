@@ -1,7 +1,9 @@
 # Motivation
 
 I often have to copy things on the command line when working on my dev environment (Windows cmd prompt + WSL). Having to remember the exact paths to files let alone what is in the 
-directories that I am trying to copy to and from takes up too much of my brain power. I wanted to build something that would take a lot of the thinking out of it.
+directories that I am trying to copy to and from takes up too much of my brain power. I wanted to build something that would take a lot of the thinking out of it. I would like this
+to be portable to Linux, Windows, and macOS.
+
 
 ## Features to include 
 
